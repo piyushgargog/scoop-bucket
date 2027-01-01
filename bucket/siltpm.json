@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "description": "Silt (CLI: siltpm) — local-first terminal project manager with agent-native snapshot VCS, MCP, and optional team sync",
+  "homepage": "https://github.com/piyushgargog/silt",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/piyushgargog/silt/releases/download/v0.1.0/siltpm-windows-amd64.zip",
+      "hash": "70508bc8c76e621ead298d3cadb63d9cb58a0de15977739d8aaa6d81eeed396e"
+    }
+  },
+  "bin": [
+    "siltpm.exe",
+    "siltpmd.exe"
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/piyushgargog/silt/releases/download/v$version/siltpm-windows-amd64.zip"
+      }
+    }
+  }
+}
